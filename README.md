@@ -2,6 +2,7 @@
 
 > **Z 系开源项目导航**：本项目属于 Z 系开源生态。项目入口 [zpascal.net/](https://zpascal.net/) · 能力与下载总览 [zpascal.net](https://zpascal.net/) · 桌面工作台 [Z-Studio](https://zpascal.net/zstudio.html) · 开源主页 [GitHub @PassByYou888](https://github.com/PassByYou888) · 问题反馈 [Issues](https://github.com/PassByYou888/ZAI_1.41/issues)
 
+> 中文版：[README.md](README.md) | English version: [README_en.md](README_en.md)
 
 > **开发理念：以人类为中心，借助 AI 的力量。** 老张的所有项目都坚持这一原则：离开 AI 之后，人类仍然可以胜任并接手现有的开发。例如，你现在使用一个仓库的代码继续开发，可以完全脱离 AI，依靠源码、文档和常规工程流程独立完成；AI 只是加速开发的力量，不是接手项目的门槛。
 Z-AI V1.41 Beta1
@@ -9,22 +10,18 @@ Z-AI V1.41 Beta1
 # 计算引擎部署说明
 [百度网盘中的依赖库下载](https://pan.baidu.com/s/1C1rPukLMIQ0MC4CPs8l0AQ?pwd=8888) 提取码:8888
 
-
 - 把网盘依赖库拉下来
 - 将Binary是解压放在Demo/Binary目录中
 - 选择对应的计算引擎放在Demo/Binary覆盖
 - 注意这里要覆盖两次,第一次解压Binary,第二次是解压其中一个计算引擎,这两次操作都是把文件放在Demo/Binary目录覆盖
 - 先Binary压缩包,再计算引擎压缩包,注意顺序不要错
 
-
 # DLL依赖库部署
 - 在Demo/Binary找到vcruntime这类依赖库,安装它
 - 如果是OneAPI,X86,X64这类计算引擎直接使用即可
 - 如果使用cuda计算引擎,在Demo/Binary找到Install_CUDA_Library.bat,运行它
 
-
 by.qq600585
-
 
 2025-1-22
 
